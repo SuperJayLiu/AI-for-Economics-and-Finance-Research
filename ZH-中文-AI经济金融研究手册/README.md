@@ -6,7 +6,7 @@
 > 本仓库不是提示词合集，也不是 AI 工具排行榜。它的核心目标是帮助研究者建立可核查、可复现、可追踪、负责任的 AI 辅助研究工作流。
 
 > [!NOTE]
-> 工作论文版本：可以在 SSRN [阅读、下载或分享论文](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6828424)。该论文基于本仓库 `v1.0.0` 版本；当前仓库版本为 `v1.0.1`。
+> **定期更新：** 本项目会定期审计并更新研究方法、官方资源和经核查的 AI 研究工作流。具体变更请查看[更新日志](../99-Repository-Reference-and-Maintenance/reference-files/CHANGELOG.md)。
 
 > [!TIP]
 > 如果你想把整个仓库当作一个 AI research skill 使用，请先打开英文根目录下的 [`skill-pack/`](../skill-pack/README.md)。里面有一步一步的下载、复制、上传和项目设置说明，也包含中文使用入口。

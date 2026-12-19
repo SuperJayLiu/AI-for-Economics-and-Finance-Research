@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 2026-12-19: Removed the handbook working-paper link from both entry pages and the citation guide; added bilingual regular-update notices. Other research resources and pending maintenance work are retained.
+
 - Added a new survey, randomized-experiment, preregistration/PAP, implementation-audit, and complex-survey skill family.
 - Added a new systematic-review and meta-analysis family covering protocols, searches, screening ledgers, report/version deduplication, estimand harmonization, dependent effects, pooling, and publication-selection audits.
 - Added a provider-neutral data-acquisition contract with source preflight, explicit fallback checkpoints, no silent simulated-data substitution, and provenance records.
@@ -12,7 +14,7 @@
 
 ## v1.0.1 - 2026-05-26
 
-- Added a top-of-README link to the SSRN working paper version based on repository `v1.0.0`: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6828424.
+- Added a top-of-README working-paper link based on repository `v1.0.0` (retired on 2026-12-19).
 - Set repository citation metadata to `v1.0.1`.
 - Added English and Chinese acknowledgements for the AI-self-help group set up by Prof. Lorenz Kueng at USI Lugano and for scholars sharing AI, economics, and finance resources online.
 
