@@ -19,12 +19,6 @@ Liu, Chaojie. 2026. *AI for Economics and Finance Research*. Version 1.0.1. GitH
 }
 ```
 
-## Working Paper Version
-
-The SSRN working paper version is based on repository `v1.0.0`:
-
-https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6828424
-
 ## Citing A Specific Page
 
 Include the page title, repository title, URL, and access date.

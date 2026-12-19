@@ -6,7 +6,9 @@ A practical, GitHub-native handbook and resource library for using AI responsibl
 > This repository is built around a simple workflow: read the handbook, copy a skill, use it on a real research task, verify the output, and record what changed.
 
 > [!NOTE]
-> Working paper version: [read, download, or share the SSRN paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6828424), based on repository `v1.0.1`. Current repository version: `v1.0.1`.
+> **Regular updates:** This project is maintained and updated regularly as research methods, official documentation, and verified AI workflows evolve. See the [changelog](99-Repository-Reference-and-Maintenance/reference-files/CHANGELOG.md) for recorded changes.
+>
+> **定期更新：** 本项目会定期审计并更新研究方法、官方资源和经核查的 AI 研究工作流；具体变更见[更新日志](99-Repository-Reference-and-Maintenance/reference-files/CHANGELOG.md)。
 
 > [!TIP]
 > To use this repository as one AI skill for a real research project, open [`skill-pack/`](skill-pack/README.md). It gives step-by-step guidance for downloading the skill pack, adding it to ChatGPT/Claude/Codex-style tools, and using the handbook knowledge inside one research workspace.
