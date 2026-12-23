@@ -524,3 +524,7 @@ These are not fully settled and should be updated carefully:
 | AI for teaching | course assistants and study tools are improving | student privacy, academic integrity, instructor controls |
 | LLM-generated variables | AI can become a measurement instrument in empirical work | validation, model-version drift, prompt sensitivity, disclosure norms |
 | AI execution layer | agents can now clean data and implement estimators | reproducibility, data lineage, and toy-data tests |
+
+## Dated Method Maintenance: 2026-12-23
+
+Laurent Berge/fixest maintainers and `bencharoenwong`, [PR #722](https://github.com/lrberge/fixest/pull/722), merged 2026-12-20: single-series Newey-West parallel lag coverage. Use the existing [empirical-method audit](../02-Copy-and-Use-AI-Research-Instructions-and-Templates/skills/03-empirical-methods-skills-for-economics-research.md#newey-west-thread-consistency-check). Source license: GPL-3 per pinned DESCRIPTION; original workflow adaptation only, no source/test/data/documentation copying. Checked 2026-12-23. Merge status does not prove installed release behavior.

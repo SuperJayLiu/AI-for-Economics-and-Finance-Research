@@ -102,3 +102,9 @@ Before adding or replacing an online skill:
 5. if the license is absent or unclear, do not copy—link or describe only at a high level;
 6. add positive trigger, near-miss/non-trigger, and missing-input/adversarial eval cases;
 7. update `SKILL-SOURCE-AUDIT.md` and the destination page's `Sources and Workflow Influences` section together.
+
+## Covariance Implementation Changes
+
+When a source change makes covariance estimates depend on execution settings, require fixed data/order/model/lag/corrections, version and compiler/thread provenance, full-matrix comparisons with declared tolerances, and an aligned independent reference. Unexplained material differences block interpretation. Distinguish source inspection from local numerical execution and merged development code from released installations.
+
+Sources and workflow influences: Laurent Berge/fixest maintainers, contributor `bencharoenwong`, [PR #722](https://github.com/lrberge/fixest/pull/722), merged 2026-12-20; GPL-3 source license verified in pinned DESCRIPTION. Original acceptance-rule adaptation; no code, fixtures, data, document wording or extended structure copied. Checked 2026-12-23.

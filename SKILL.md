@@ -51,7 +51,7 @@ If the AI tool cannot open links, ask the user to paste the relevant README or s
 | systematic review, screening, or meta-analysis | `02/skills/20-systematic-review-and-meta-analysis-skills.md` |
 | survey, randomized experiment, power, or preregistration/PAP | `02/skills/19-survey-experiment-and-preregistration-skills.md` |
 | writing or revising a paper | `02/skills/02-paper-drafting-revision-and-citation-skills.md` |
-| economics empirical methods | `02/skills/03-empirical-methods-skills-for-economics-research.md` |
+| economics empirical methods, single-series Newey-West thread consistency | `02/skills/03-empirical-methods-skills-for-economics-research.md` |
 | finance empirical methods | `02/skills/04-empirical-methods-skills-for-finance-research.md` |
 | causal inference, DiD, IV, RD, panel FE, time series, forecasting, real-time vintages | `02/skills/11-causal-inference-econometrics-and-time-series-skills.md` |
 | Stata, R, Python, debugging, code review | `02/skills/08-coding-data-analysis-and-debugging-skills.md` |

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 2026-12-23: Updated the existing economics methods audit with single-series Newey-West thread consistency and aligned independent covariance checks, following fixest PR #722. Synchronized English/Chinese navigation, packaged routing, source ledger and maintenance standards; no new skill family. Source inspection only, no installed-release or numerical-test claim.
+
 - Added a new survey, randomized-experiment, preregistration/PAP, implementation-audit, and complex-survey skill family.
 - Added a new systematic-review and meta-analysis family covering protocols, searches, screening ledgers, report/version deduplication, estimand harmonization, dependent effects, pooling, and publication-selection audits.
 - Added a provider-neutral data-acquisition contract with source preflight, explicit fallback checkpoints, no silent simulated-data substitution, and provenance records.

@@ -119,6 +119,7 @@ Check:
 10. Are coefficient interpretations correct?
 11. Does the estimator match current applied standards for the design?
 12. Is inference justified rather than mechanically chosen?
+13. For single-series Newey-West inference, apply the thread consistency check below and report unresolved covariance differences.
 
 Return:
 - Major issues.
@@ -220,3 +221,31 @@ Also return a checklist of claims in the paper that should be softened.
 ```
 
 Sources and workflow influences: Paul Goldsmith-Pinkham's Applied Empirical Methods course emphasis on practical implementation, research design intuition, communication, and disentangling the experiment behind causal claims.
+
+## Newey-West Thread Consistency Check
+
+Use within Skill 2 when auditing single-series Newey-West inference, especially `fixest::NW(lag)` with multiple threads. Supply the model, exact estimation rows and time order, lag/kernel, finite-sample correction, package version or commit, and compiler/OpenMP/thread settings.
+
+1. Hold data, regressors, ordering, lag and corrections fixed; compare the full covariance matrix using one thread and the production thread count. Record maximum absolute and relative differences with a stated numerical tolerance.
+2. On a small reference problem, compare with an independent Newey-West implementation after aligning lag weights, prewhitening and finite-sample adjustments. Include a lag/thread combination that exercises parallel lag partitioning; a single passing configuration is insufficient.
+3. Return the settings, matrix comparison, affected tables and unresolved discrepancies. Stop interpreting significance when material differences remain. Do not select threads to obtain preferred significance.
+
+Official fixest PR #722 was merged on 2026-12-20: some parallel lag partitions omitted trailing terms in single-series Newey-West covariance calculations. This check adds a concrete computational invariance requirement to the existing inference audit. It does not change the identification design or establish HAC validity for the data. The reviewed patch concerns the single-series path; do not infer the same defect for panel Newey-West or Driscoll-Kraay. Installed release availability and local numerical behavior were not tested here.
+
+### Sources and Workflow Influences: Thread Consistency
+
+Laurent Berge and the fixest maintainers; contributor `bencharoenwong`, [Keep all Newey-West lags when computing time-series standard errors in parallel, PR #722](https://github.com/lrberge/fixest/pull/722), merged commit [963d1e7](https://github.com/lrberge/fixest/commit/963d1e7f354fa535d7a325664d4a010e6eeb1ef4). The pinned DESCRIPTION identifies Berge as author/maintainer and GPL-3 as the source-code license. Borrowed insight: thread-dependent lag coverage requires a fixed-specification covariance comparison. This is original workflow prose; no upstream code, test fixtures, example data, documentation text or extended structure was copied. GPL source rights do not relicense upstream material as this repository's MIT content. Checked 2026-12-23; source inspected, not executed.
+
+## Parallel Time-Series Covariance Acceptance Check
+
+Use within the existing methods-to-code audit when time-series Newey–West inference uses parallel computation or a software update changes standard errors. Collect the exact package build/commit, OpenMP availability, effective thread count, ordered sample and time index, lag length, kernel, prewhitening, and finite-sample adjustments. Missing settings are unresolved inputs, not permission to choose defaults.
+
+1. Hold the model, rows, ordering, scores, and covariance settings fixed; compare the full covariance matrix with one and multiple effective threads over several lag lengths, including lengths that do not divide evenly across workers. An ignored thread setting on a non-OpenMP build does not test the parallel path.
+2. Compare with an independent covariance implementation using the same estimator, sample, kernel, lag, prewhitening and adjustment conventions. Do not interpret a mismatch caused by different defaults as evidence of a package bug.
+3. Return a build/settings manifest, full-matrix differences and predeclared numerical tolerances, affected standard errors/confidence intervals, and a pass/fail/unresolved decision. If differences exceed tolerance, hold the inference claim and isolate the computation; changing the thread count is not an economic robustness test.
+
+For fixest time-series `NW(lag)`, official PR #722 corrects incomplete lag coverage in a parallel path. Do not extrapolate its scope to panel Newey–West or Driscoll–Kraay, or infer causal validity from numerical agreement. A release number alone is insufficient: verify that the installed build contains the fix and exercise its parallel path.
+
+## Sources and Workflow Influences
+
+- Laurent Bergé and the fixest team; contributor Ben Charoenwong (`bencharoenwong`), merged by Kyle Butts (`kylebutts`). [fixest PR #722](https://github.com/lrberge/fixest/pull/722), “Keep all Newey-West lags when computing time-series standard errors in parallel”, merged 2026-12-20; [pinned DESCRIPTION](https://github.com/lrberge/fixest/blob/963d1e7f354fa535d7a325664d4a010e6eeb1ef4/DESCRIPTION) declares GPL-3 and package author/maintainer identity. Checked 2026-12-23. Influence: thread-count invariance and matched covariance verification. Original workflow prose only; no upstream code, tests, numerical results, or documentation wording copied. The source retains its own license. The merged development fix does not establish availability in an installed or CRAN release; upstream tests were inspected, not executed here.
