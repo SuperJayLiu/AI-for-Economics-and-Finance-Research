@@ -102,3 +102,7 @@ Before adding or replacing an online skill:
 5. if the license is absent or unclear, do not copy—link or describe only at a high level;
 6. add positive trigger, near-miss/non-trigger, and missing-input/adversarial eval cases;
 7. update `SKILL-SOURCE-AUDIT.md` and the destination page's `Sources and Workflow Influences` section together.
+
+## Weighted-Sample Software Checks
+
+For a sample-sensitive update, require an explicit effective-row contract, aligned inputs, automatic-selection comparisons, tolerances and a stop condition. A fixed-bandwidth coefficient comparison alone cannot certify a bandwidth-selection fix. See the [RD weighted-sample audit](../../02-Copy-and-Use-AI-Research-Instructions-and-Templates/skills/03-empirical-methods-skills-for-economics-research.md#rd-zero-weight-sample-audit) and its source/rights attribution.

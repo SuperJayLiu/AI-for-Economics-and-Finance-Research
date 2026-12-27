@@ -98,3 +98,7 @@ Always apply these rules.
 ## Access Reality
 
 This skill can use local reference files only if the AI tool has access to them. If not, ask the user to paste the relevant file. Do not pretend to have read unavailable files.
+
+## Weighted RD Routing
+
+For RD with zero observation weights, load [empirical methods for economics](references/05-empirical-methods-economics.md#rd-zero-weight-sample-audit) and compare with explicit row deletion before accepting automatic bandwidths.

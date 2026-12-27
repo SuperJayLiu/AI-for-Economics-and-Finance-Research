@@ -371,3 +371,7 @@ Risks/failure modes:
 Verification checklist:
 External inspiration or source, if any:
 ```
+
+## Weighted RD Verification
+
+For RD observation weights containing zeros, use the [RD zero-weight sample audit](skills/03-empirical-methods-skills-for-economics-research.md#rd-zero-weight-sample-audit) before accepting automatic bandwidths or inference.
