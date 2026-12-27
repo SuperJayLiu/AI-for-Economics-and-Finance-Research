@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- 2026-12-26: Updated the existing economics methods skill and packaged reference with an RD zero-observation-weight sample/bandwidth audit; synchronized bilingual navigation, routers, source attribution and review standards. No new skill family; source inspection only, no installed-package verification claim.
+
 - Added a new survey, randomized-experiment, preregistration/PAP, implementation-audit, and complex-survey skill family.
 - Added a new systematic-review and meta-analysis family covering protocols, searches, screening ledgers, report/version deduplication, estimand harmonization, dependent effects, pooling, and publication-selection audits.
 - Added a provider-neutral data-acquisition contract with source preflight, explicit fallback checkpoints, no silent simulated-data substitution, and provenance records.

@@ -107,3 +107,7 @@ Use a dedicated MCP server only if users need searchable, tool-call access to th
 - `get_chinese_page(section)`
 
 An MCP server is more powerful but requires installation, permissions, hosting or local setup, and maintenance. Start with this skill router first.
+
+## Weighted RD Routing
+
+For zero observation weights in RD, load [02-Copy-and-Use-AI-Research-Instructions-and-Templates/skills/03-empirical-methods-skills-for-economics-research.md](02-Copy-and-Use-AI-Research-Instructions-and-Templates/skills/03-empirical-methods-skills-for-economics-research.md#rd-zero-weight-sample-audit) and verify sample exclusion before automatic bandwidth selection.

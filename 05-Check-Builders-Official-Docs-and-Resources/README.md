@@ -524,3 +524,9 @@ These are not fully settled and should be updated carefully:
 | AI for teaching | course assistants and study tools are improving | student privacy, academic integrity, instructor controls |
 | LLM-generated variables | AI can become a measurement instrument in empirical work | validation, model-version drift, prompt sensitivity, disclosure norms |
 | AI execution layer | agents can now clean data and implement estimators | reproducibility, data lineage, and toy-data tests |
+
+## RD Weighted-Sample Source Check — 2026-12-26
+
+Sebastian Calonico, Matias D. Cattaneo, Max H. Farrell and Rocio Titiunik; rdpackages/rdrobust, [“Exclude zero weights before bandwidth selection in R and Python”](https://github.com/rdpackages/rdrobust/commit/5e903a341a4ce61fdb867723eaacd3ef28dde2c3), committed 2026-12-22. [Pinned LICENSE](https://github.com/rdpackages/rdrobust/blob/614871821c1001b2e21271e5331f24be3fd7fc9a/LICENSE.md) and [DESCRIPTION](https://github.com/rdpackages/rdrobust/blob/614871821c1001b2e21271e5331f24be3fd7fc9a/R/rdrobust/DESCRIPTION) identify GPL-3 and the authors. Checked 2026-12-26. Influence: audit the effective weighted sample before automatic bandwidth selection, then compare with explicit deletion. This is original workflow prose; no upstream code, tests, fixtures, manual wording, figures or extended structure copied. Source assets retain GPL-3; no package installation, upstream test execution or distribution-channel availability is certified.
+
+Adaptation: [existing economics methods audit](../02-Copy-and-Use-AI-Research-Instructions-and-Templates/skills/03-empirical-methods-skills-for-economics-research.md#rd-zero-weight-sample-audit); no new skill family.
